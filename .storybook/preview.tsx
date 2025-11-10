@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Preview } from '@storybook/react';
 import 'stories/assets/variables.scss';
+import '../app/scss/v2/styles.scss';
 import { I18nextProvider } from 'react-i18next';
 import AppProvider from '../app/modules/user/shared/infrastructure/context/AppProvider';
 import defaultAppProps from '../app/modules/user/shared/fixtures/appProps.ts';
