@@ -1,0 +1,147 @@
+/* ==========================================================================
+   #LOGIN PAGE
+   ========================================================================== */
+
+// Variables
+$login-primary-color: #4a6272;
+$login-link-color: #4a6272;
+$login-text-color: #4e5a66;
+$login-text-light: #6d7a86;
+
+// Sobrescribir la variable CSS del botón en el contexto del login
+.login-form-container {
+    --brand-color-2: #4a6272;
+}
+
+.login-form-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+    
+    @media (min-width: $screen-md-min) {
+        min-height: auto;
+        padding: 60px 40px;
+    }
+}
+
+.login-form-wrapper {
+    width: 100%;
+    max-width: 420px;
+}
+
+// Header
+.login-header {
+    margin-bottom: 30px;
+}
+
+.login-title {
+    font-size: 24px;
+    line-height: 1.3;
+    color: $login-text-color;
+    margin: 0 0 18px 0;
+    font-weight: 400;
+    
+    @media (min-width: $screen-sm-min) {
+        font-size: 32px;
+    }
+}
+
+.login-subtitle {
+    font-size: 16px;
+    line-height: 1.5;
+    color: $login-text-color;
+    margin: 0 0 14px 0;
+    font-weight: 500;
+}
+
+.login-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: $login-text-light;
+    margin: 0;
+}
+
+// Formulario - Sobrescribir estilos del botón submit
+.login-form {
+    // Targeting específico para el botón secondary dentro del login
+    .a-button--secondary {
+        background-color: $login-primary-color !important;
+        color: #ffffff !important;
+        
+        &:hover {
+            background-color: darken($login-primary-color, 8%) !important;
+        }
+        
+        &:active,
+        &:focus {
+            background-color: darken($login-primary-color, 10%) !important;
+        }
+    }
+}
+
+// Sección de registro
+.login-register {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 28px;
+    margin-top: 10px;
+}
+
+.login-register__text {
+    font-size: 14px;
+    color: $login-text-color;
+    margin: 0 0 10px 0;
+}
+
+.login-register__link-wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    
+    &:hover {
+        gap: 10px;
+        
+        .login-register__link {
+            color: darken($login-link-color, 10%);
+        }
+    }
+}
+
+.login-register__link {
+    font-size: 14px;
+    font-weight: 600;
+    color: $login-link-color;
+    text-decoration: underline;
+    transition: all 0.2s ease;
+}
+
+.login-register__icon {
+    font-size: 20px;
+    font-weight: bold;
+    color: $login-link-color;
+}
+
+// Imagen
+.login-image-container {
+    display: none;
+    
+    @media (min-width: $screen-md-min) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        height: 100vh;
+        position: sticky;
+        top: 0;
+    }
+}
+
+.login-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
